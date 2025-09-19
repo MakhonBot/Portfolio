@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>
+            Portfolio!
+        </title>
+        <style>
+          button {
+            color: darkslategrey;
+            background-color: rgb(127, 209, 106);
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 20px;
+            margin: 20px;
+          }
+          h1 {
+            font-family: 'Courier New', Courier, monospace;
+            color: rgb(127, 209, 106);
+          }
+          body {
+            background-color: rgb(238, 238, 238);
+          }
+          img {
+            border-radius: 10px;
+          }
+        </style>
+    </head>
+    <body>
+        <center>
+    <h1><u>About me:</u></h1>
+    <img src="Makhon PFP.jpg">
+    <br>
+    <button onclick="makhon()">Know more!</button>
+    <p id="makhoninfo"></p>
+    <a href="https://pin.it/5rjI1cWIi" target="_blank"><img src="makhonmahipinnnnnnnnnnnnnnnnnnnnnnn.JPG"></a>
+    <br>
+    <button onclick="makhonpininfo()">Know more!</button>
+    <p id="pininfo"></p>
+    </center>
+        <script>
+        function makhon() {
+            document.getElementById("makhoninfo").innerHTML = "That's me in the picture. Yes, I am indeed a piece of butter. My name is Makhon. It's so nice to meet you!";
+        }
+        function makhonpininfo() {
+            document.getElementById("pininfo").innerHTML = "Go follow my pinterest even though I don't post anything ;p";
+        }
+        </script>
+    </body>
+</html>
